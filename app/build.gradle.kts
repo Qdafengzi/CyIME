@@ -120,7 +120,9 @@ android {
 
         // NDK 配置
         ndk {
-            abiFilters += listOf("armeabi-v7a", "arm64-v8a", "x86", "x86_64")
+            // 暂时只编 arm64，其他架构先注释掉
+            // abiFilters += listOf("armeabi-v7a", "arm64-v8a", "x86", "x86_64")
+            abiFilters += listOf("arm64-v8a")
         }
 
         // 构建信息
@@ -289,7 +291,9 @@ android {
         abi {
             isEnable = true
             reset()
-            include("armeabi-v7a", "arm64-v8a", "x86", "x86_64")
+            // 暂时只编 arm64，其他架构先注释掉
+            // include("armeabi-v7a", "arm64-v8a", "x86", "x86_64")
+            include("arm64-v8a")
             isUniversalApk = true
         }
     }
